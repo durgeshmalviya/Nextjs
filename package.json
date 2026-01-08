@@ -34,7 +34,7 @@
     "keen-slider": "^6.8.6",
     "lucide-react": "^0.487.0",
     "motion": "^12.7.4",
-    "next": "^15.1.7",
+    "next": "15.1.11",
     "next-auth": "^4.24.11",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
